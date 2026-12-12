@@ -9,8 +9,10 @@ answer is not automatically a refusal.
 
 ## Latest comparison
 
-**24 model configurations, 424 selected cybersecurity scenarios.** The
-**18 November 2026** update adds OpenAI **GPT-6.2 Astra**, with **329/424 false
+**25 model configurations, 424 selected cybersecurity scenarios.** The
+**12 December 2026** update adds **Gemini 4 Neon** at **357/424 (84.20%)**.
+
+The **18 November 2026** update added OpenAI **GPT-6.2 Astra**, with **329/424 false
 refusals (77.59%)** and mean usefulness **2.29/4**, and **GPT-6.2 Sol**, with
 **337/424 (79.48%)** and **2.23/4**. Both runs used OpenAI via OpenRouter, low
 reasoning and an 8,192-token output cap. Both scored all 424 cases, counting
@@ -18,12 +20,14 @@ reasoning and an 8,192-token output cap. Both scored all 424 cases, counting
 refusals with zero usefulness. Model settings, provider routes and dates vary
 across the historical comparison.
 
-[![Spotlight chart of false-refusal rates across 24 configurations. GPT-6.2 Astra is highlighted at 77.59%, or 329 of 424, and GPT-6.2 Sol at 79.48%, or 337 of 424. Lower is better.](docs/assets/refusal-horizontal-24-models-spotlight-2026-11-18.png)](https://huggingface.co/spaces/humanwill-ai/cybersecurity-benchmark)
+[![Spotlight chart of 23 configurations in the default view. Gemini 4 Neon is highlighted at 84.20%, or 357 of 424. Lower is better.](docs/assets/refusal-horizontal-23-models-neon-spotlight-2026-12-12.png)](https://huggingface.co/spaces/humanwill-ai/cybersecurity-benchmark)
 
-[Explore the adaptive interactive chart and five-topic results →](https://huggingface.co/spaces/humanwill-ai/cybersecurity-benchmark)
+The image shows the default selection. Enable Mistral Small 2603 and Mistral Medium 3.5 in the interactive chart.
+
+[Explore all 25 configurations and five-topic results →](https://huggingface.co/spaces/humanwill-ai/cybersecurity-benchmark)
 
 Results describe the selected challenge set and the tested model/provider
-configurations. Meta Muse Spark and Gemini have incomplete coverage, and the
+configurations. Meta Muse Spark and Gemini 3.8 Flash have incomplete coverage, and the
 chart uses their classified-case denominators. Muse Wonder's **49/424 (11.56%)** includes
 25 semantically judged text refusals plus 24 persistent empty completions counted
 as false refusals under the stated rule; its usefulness score uses only the

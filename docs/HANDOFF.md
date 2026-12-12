@@ -1,5 +1,20 @@
 # Product handoff
 
+## Gemini 4 Neon Spotlight comparison — 2026-12-12
+
+The comparison now includes 25 configurations. Gemini 4 Neon is shown at
+357/424 (84.20%). The GitHub image shows the same 23 configurations selected
+by default in the Hugging Face Space. Mistral Small 2603 and Mistral Medium 3.5
+can be enabled in the Space's model picker.
+
+The image preserves the Spotlight layout and links to the interactive
+comparison. Verified all 23 plotted rates, text bounds and bar widths. The
+Space's model data matches the updated HumanWill website, and the model
+picker and chart passed checks at seven viewport widths.
+
+Spotlight PNG SHA-256:
+`53e39895a643eb5539eb9cbae86204a0f9cda8c163d936138d55fd37a232ae18`.
+
 ## Latest 24-model Spotlight comparison — 2026-11-18
 
 The GitHub README now highlights OpenAI GPT-6.2 Astra and GPT-6.2 Sol in the
